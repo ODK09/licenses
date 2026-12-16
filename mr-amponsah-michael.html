@@ -51,7 +51,7 @@ document.getElementById("card").innerHTML = `
 <div class="weave"></div>
 <div class="head">
   ${P.logo ? `<img class="logo reveal" style="--i:0" src="${esc(P.logo)}" alt="" onerror="this.remove()">` : ""}
-  <div class="photo reveal" style="--i:0">${P.photo ? `<img src="photos/${encodeURIComponent(P.photo)}" alt="" onerror="this.remove()">` : ""}${esc(initials)}</div>
+  <div class="photo reveal" style="--i:0">${P.photo ? `<img src="${encodeURIComponent(P.photo)}" alt="" onerror="this.remove()">` : ""}${esc(initials)}</div>
   <h1 class="reveal" style="--i:1">${esc(P.name)}</h1>
   ${P.calling ? `<div class="role reveal" style="--i:2">${esc(P.calling)}</div>` : ""}
   ${valid === null ? "" : `<div class="status reveal ${valid?"ok":"bad"}" style="--i:3">${valid ? "License valid" : "License expired"}</div>`}
